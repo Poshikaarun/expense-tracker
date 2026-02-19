@@ -1,4 +1,4 @@
-E#EXPENSE TRACKER
+#EXPENSE TRACKER
 Expense Tracker is a simple and intuitive application to help users track their daily expenses, manage budgets, and get insights into their spending habits. It’s perfect for students, professionals, or anyone who wants to take control of their finances.
 
 
